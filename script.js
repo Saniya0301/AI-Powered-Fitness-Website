@@ -32,7 +32,7 @@ chatimg.addEventListener("click", () => {
   chatimg.src = chatbox.classList.contains("active-chat-box") ? "cross.svg" : "chatbot.svg";
 });
 
-const Api_url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyCrefZeWlNGr1ZxNvz8mh4LGCxd_LCk75g";
+//const Api_url = 
 
 async function generateApiResponse(aiChatBox) {
   const textElement = aiChatBox.querySelector(".text");
@@ -190,3 +190,4 @@ ai.addEventListener("click", () => {
   recognition.start();
   speakpage.style.display = "flex";
 });
+
